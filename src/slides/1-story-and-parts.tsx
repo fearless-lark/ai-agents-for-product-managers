@@ -7,7 +7,7 @@ import olxInjection from '../assets/olx/3-injection.webp';
 import olxPrompt from '../assets/olx/4-prompt.webp';
 import olxStart from '../assets/olx/1-start.webp';
 import speaker from '../assets/speaker.webp';
-import { Chat, CircleMap, Frame, Shot, StepHeader, Table, type SlideDef } from '../components/ui';
+import { Chat, CircleMap, Frame, Shot, Source, StepHeader, Table, type SlideDef } from '../components/ui';
 
 function Title() {
   return (
@@ -33,7 +33,7 @@ function Speaker() {
           <ul>
             <li>12 років в IT: 7 в аутсорсингу та 5 у продуктах</li>
             <li>Будував AI-проєкти на всіх етапах: Discovery, PoC, MVP, Alpha, Beta, Production</li>
-            <li>Архітектор / CTO компанії, що розробляє ШІ-рішення</li>
+            <li>Архітектор / CTO в <Source href="https://remilink.com/">remilink</Source>, розробляємо ШІ-рішення</li>
             <li>За освітою математик. Займаюся ШІ ще з універу, тобто весь свій професійний шлях</li>
           </ul>
         </div>
