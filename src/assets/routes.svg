@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMaxYMax slice">
+  <defs>
+    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="1000" y2="0">
+      <stop offset="0" stop-color="#958cff" stop-opacity="0" />
+      <stop offset="1" stop-color="#958cff" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <!-- Raised so that nothing crosses the bottom line with the page number. -->
+  <g transform="translate(0 -56)">
+  <g fill="none" stroke="url(#f)" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M120 690H506M534 690H700V664H846M874 664H980V696H1180" />
+    <path d="M520 676V650H660M860 650V632H1006M1034 632H1096M1144 632H1222V486" />
+    <path d="M1020 618V592H1160V560H1222M1020 646V664H1120V696" />
+    <path d="M1222 458V330H1250M1222 380H1196V300M1222 330V214M1222 186V130H1250" />
+  </g>
+  <g fill="#35246f" stroke="#a9a2ff" stroke-opacity="0.9" stroke-width="1.5">
+    <path d="M520 676L534 690L520 704L506 690Z" stroke-opacity="0.5" />
+    <path d="M860 650L874 664L860 678L846 664ZM1020 618L1034 632L1020 646L1006 632ZM1222 458L1236 472L1222 486L1208 472ZM1222 186L1236 200L1222 214L1208 200Z" />
+    <path d="M1096 620H1144V644H1096ZM1178 276H1214V300H1178Z" />
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMaxYMax slice">
+  <g fill="none" stroke="#958cff" stroke-opacity="0.5" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M1228 636V572M1228 548V420H1250M1228 480H1210V398M1228 420V282M1228 258V150H1250M1228 200H1210V120" />
+  </g>
+  <g fill="#2c1c5e" stroke="#a9a2ff" stroke-opacity="0.6" stroke-width="1.5">
+    <path d="M1228 548L1240 560L1228 572L1216 560ZM1228 258L1240 270L1228 282L1216 270ZM1202 382H1218V398H1202Z" />
+  </g>
+</svg>
