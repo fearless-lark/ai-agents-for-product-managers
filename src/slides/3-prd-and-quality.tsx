@@ -502,6 +502,7 @@ function Closing() {
       <p className="lead">Якщо є питання чи потрібна консультація, пишіть.</p>
       <p className="contact">
         LinkedIn: <Source href="https://www.linkedin.com/in/oleh-yashchuk/">linkedin.com/in/oleh-yashchuk</Source>
+        <Source href="https://remilink.com/">remilink.com</Source>
       </p>
     </Frame>
   );
